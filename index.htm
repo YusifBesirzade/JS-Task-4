@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p {
+            font-weight: bold;
+            background-color: rgb(11, 11, 11);
+            color: rgb(255, 255, 255);
+            width: 200px;
+            text-align: center;
+            text-shadow: 0px 3px 2px 3px white;
+            box-shadow: 1px 2px 2px 0px #333;
+        }
+    </style>
+</head>
+<body>
+    <h3>Task 1: Fibonacci</h3>
+    <input type="number" id="a">
+    <button onclick="fibonat()">=</button>
+    <p id="ntcfibonat"></p>
+
+    <h3>Task 2: Kvadrat Kök</h3>
+    <input type="number" id="b">
+    <button onclick="kokhesabla()">Göndər</button>
+    <p id="ntckok"></p>
+
+    <h3>Task 3: Tək və Cüt Yoxla</h3>
+    <input type="number" id="c">
+    <button onclick="yoxla()">Göndər</button>
+    <p id="ntcyoxla"></p>
+
+    <script>
+        // task1
+        const a = document.getElementById('a')
+        const ntcfibonat = document.getElementById('ntcfibonat')
+        function fibonat() {
+            let kod = '0, 1'
+            let f1 = 0
+            let f2 = 1
+            for (let i = 3; i <= +a.value; i++) {
+            let yeni = f1 + f2
+            kod += ', ' + yeni
+            f1 = f2
+            f2 = yeni
+            }
+            ntcfibonat.innerHTML = kod
+        }
+
+        // task2
+        const b = document.getElementById('b')
+        const ntckok = document.getElementById('ntckok')
+        function kokhesabla() {
+            let kok = Math.sqrt(b.value)
+            ntckok.innerHTML = `Kvadrat Kök: ${kok}`
+        }
+
+        // task3 
+        const c = document.getElementById('c')
+        const ntcyoxla = document.getElementById('ntcyoxla')
+        function yoxla() {
+            if (c.value % 2 == 0) {
+                ntcyoxla.innerHTML = `${c.value} Cütdür.`
+            }
+            else {
+                ntcyoxla.innerHTML = `${c.value} Təkdir.`
+            }
+        }
+    </script>
+</body>
+</html>

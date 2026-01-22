@@ -5,8 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        p {
+        .p1 {
             font-weight: bold;
+            font-size: 20px;
+            width: 1200px;
+        }
+        .p2, .p3 {
+            font-weight: bold;
+            font-size: 20px;
             background-color: rgb(11, 11, 11);
             color: rgb(255, 255, 255);
             width: 200px;
@@ -20,17 +26,17 @@
     <h3>Task 1: Fibonacci</h3>
     <input type="number" id="a">
     <button onclick="fibonat()">=</button>
-    <p id="ntcfibonat"></p>
+    <p class="p1" id="ntcfibonat"></p>
 
     <h3>Task 2: Kvadrat Kök</h3>
     <input type="number" id="b">
     <button onclick="kokhesabla()">Göndər</button>
-    <p id="ntckok"></p>
+    <p class="p2" id="ntckok"></p>
 
     <h3>Task 3: Tək və Cüt Yoxla</h3>
     <input type="number" id="c">
     <button onclick="yoxla()">Göndər</button>
-    <p id="ntcyoxla"></p>
+    <p class="p3" id="ntcyoxla"></p>
 
     <script>
         // task1
